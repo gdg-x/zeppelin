@@ -1,60 +1,63 @@
 - 
   id: 0
-  name: "Vitaliy"
-  surname: "Zasadnyy"
+  name: "Animesh"
+  surname: "Roy"
   title: "Sponsors and Speakers Manager"
-  thumbnailUrl: VitaliyZasadnyy.jpg
+  thumbnailUrl: anir0y.jpg
   team: true
   ribbon: 
-    - {abbr: "GDG", title: "Google Developer Group"}
+    - {abbr: "GDG", title: "Arishti Team"}
   social: 
-    - {name: "google-plus", link: "https://google.com/+VitalikZasadnyy"}
-    - {name: "twitter", link: "https://twitter.com/zasadnyy"}
-    - {name: "github", link: "https://github.com/zasadnyy"}
-    - {name: "site", link: "http://zasadnyy.com/"}
+    - {name: "twitter", link: "https://twitter.com/anir0y"}
+    - {name: "github", link: "https://github.com/anir0y"}
+    - {name: "site", link: "http://anir0y.in/"}
 - 
   id: 1
-  name: "Oleh"
-  surname: "Zasadnyy"
-  title: "Designer and Web Developer"
-  thumbnailUrl: OlehZasadnyy.jpg
+  name: "Adhokshaj"
+  surname: "Mishra"
+  title: "Malware Demi God"
+  thumbnailUrl: Mishra.jpeg
   team: true
   ribbon: 
-    - {abbr: "GDG", title: "Google Developer Group"}
+    - {abbr: "GDG", title: "Arishti Team"}
   social: 
-    - {name: "google-plus", link: "https://google.com/+OlehZasadnyy"}
-    - {name: "github", link: "https://github.com/ozasadnyy"}
+    - {name: "linkedin", link: "https://www.linkedin.com/in/adhokshajmishra/"}
+- 
 - 
   id: 2
-  name: "Ostap"
-  surname: "Andrusiv"
-  title: "Sponsors and Speakers Manager"
-  thumbnailUrl: OstapAndrusiv.jpg
+  name: "Abhisar"
+  surname: "Pandey"
+  title: "C|EH, Red Team Enthusiast"
+  thumbnailUrl: pandey.jpeg
   team: true
   ribbon: 
-    - {abbr: "GDG", title: "Google Developer Group"}
+    - {abbr: "GDG", title: "Arishti Team"}
   social: 
-    - {name: "google-plus", link: "https://google.com/+OstapAndrusiv"}
-    - {name: "twitter", link: "https://twitter.com/p1f"}
-    - {name: "site", link: "http://andrusiv.com/"}
+    - {name: "linkedin", link: "https://www.linkedin.com/in/imabhisarpandey/"}
+    - {name: "twitter", link: "https://twitter.com/imabhisarpandey"}
+- 
+- 
+  id: 3
+  name: "Kunwar"
+  surname: "Atul"
+  title: "Another AppSec & DevSecOps Guy"
+  thumbnailUrl: atul.jpeg
+  team: true
+  ribbon: 
+    - {abbr: "GDG", title: "Arishti Team"}
+  social: 
+    - {name: "linkedin", link: "https://www.linkedin.com/in/kunwaratulhax0r/"}
+    - {name: "twitter", link: "https://twitter.com/kunwaratulhax0r"}
+- 
 - 
   id: 4
-  name: "Dmytro"
-  surname: "Danylyk"
-  title: "Android Program Committee"
-  thumbnailUrl: DmytroDanylyk.jpg
-  subTeam: true
+  name: "Nidhish"
+  surname: "Pandya"
+  title: "Security Researcher | Red Teamer | Malware Freak |"
+  thumbnailUrl: nidish.jpeg
+  team: true
+  ribbon: 
+    - {abbr: "GDG", title: "Arishti Team"}
   social: 
-    - {name: "google-plus", link: "https://plus.google.com/+DmytroDanylyk"}
-    - {name: "twitter", link: "https://twitter.com/dmytrodanylyk"}
-    - {name: "github", link: "https://github.com/dmytrodanylyk"}
+    - {name: "twitter", link: "https://twitter.com/__N1gh7m4r3__"}
 - 
-  id: 7
-  name: "Valentyn"
-  surname: "Shybanov"
-  title: "Web and Cloud Program Committee"
-  thumbnailUrl: ValentynShybanov.jpg
-  subTeam: true
-  social: 
-    - {name: "google-plus", link: "https://google.com/+ValentynShybanov"}
-    - {name: "site", link: "http://olostan.name/"}
