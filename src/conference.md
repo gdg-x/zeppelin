@@ -13,7 +13,9 @@ Women Techmakers Vienna is a non-profit organization and the work done is solely
     <p>
       <b>Interested in sponsoring with us?</b> Let’s work together to make diversity not just celebrated — but the standard.
     </p>
-    <a href="https://drive.google.com/file/d/1PSXXoCbTGG8f90XBSOD4fp2cQTbGJcu7/view" class="btn">View Sponsorship Proposal</a>
+    <a href="{{ sponsorship.proposalUrl }}" class="btn">
+      View {{ sponsorship.year }} Sponsorship Proposal
+    </a>
     <br>
     <br>
     <a href="/conference/2026/">This was WTM Conference 2026</a>
